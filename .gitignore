@@ -1,0 +1,20 @@
+# Ignore virtual environment
+venv/
+
+# Ignore environment variables file
+.env
+
+# Ignore model & cache pickle files (regenerated or large)
+mab_model.pkl
+location_cache.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
